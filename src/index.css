@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* 1. Import de la fuente */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+
+/* 2. Configuración del tema para Tailwind v4 */
+@theme {
+  --color-background: #282c33;
+  --color-gray: #abb2bf;
+  --color-primary: #c778dd;
+  --color-white: #ffffff;
+
+  --font-fira: "Fira Code", monospace;
+}
+
+/* 3. Aplicación global */
+@layer base {
+  body {
+    /* Corregido: usamos el nombre exacto definido arriba */
+    background-color: var(--color-background);
+    color: var(--color-white); 
+    font-family: var(--font-fira);
+    font-variant-ligatures: contextual;
+  }
+}
